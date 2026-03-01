@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Knowledge Base Manifest",
+  "description": "Schema for manifests produced by KB scrapers. Each resource maps a source URL to extracted content.",
+  "type": "object",
+  "properties": {
+    "version": { "type": "string" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "title"],
+        "properties": {
+          "url": { "type": "string", "format": "uri", "description": "Canonical source URL" },
+          "title": { "type": "string", "description": "Page/resource title" },
+          "product": { "type": "string", "description": "Product, module, or category" },
+          "intent": { "type": "string", "description": "What this resource teaches or solves" },
+          "contentSummary": { "type": "string" },
+          "contentFilePath": { "type": "string", "description": "Path to extracted content" },
+          "resourceType": { "type": "string", "enum": ["page", "video", "downloadable"] },
+          "bundle": { "type": "string" }
+        }
+      }
+    }
+  }
+}

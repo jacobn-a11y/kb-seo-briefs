@@ -1,0 +1,40 @@
+{
+  "relevant_keywords": [
+    "resource", "timesheet", "time", "schedule", "utilization", "project",
+    "planning", "capacity", "workload", "employee", "dashboard", "profitability",
+    "allocation", "forecast", "labor", "expense", "approval", "hours", "billing",
+    "phase", "task", "kpi"
+  ],
+  "exclude_patterns": [
+    "register", "login", "auth", "page", "zip", "download", "api ", "api.",
+    "year-end", "1099", "w-2", "w-3", "technical overview", "system requirements",
+    "installation", "maintenance guide", "release notes", "changelog", "deprecated",
+    "terms of use"
+  ],
+  "priority_weights": {
+    "resource planning": 50,
+    "resource management": 50,
+    "timesheet": 45,
+    "time entry": 45,
+    "time and expense": 45,
+    "utilization": 40,
+    "profitability": 40,
+    "schedule": 35,
+    "capacity": 35,
+    "project view": 30,
+    "resource view": 30,
+    "dashboard": 25,
+    "kpi": 25,
+    "expense": 20,
+    "project": 15
+  },
+  "keyword_suffix": null,
+  "manifest_schema": {
+    "resources_key": "resources",
+    "title_key": "title",
+    "product_key": "product",
+    "intent_key": "intent",
+    "url_key": "url",
+    "content_path_key": "contentFilePath"
+  }
+}
