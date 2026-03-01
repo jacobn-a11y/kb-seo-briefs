@@ -1,7 +1,11 @@
 *.csv
 config.json
+scraper_config.json
+urls.txt
 __pycache__/
 *.pyc
 .venv/
 venv/
 .env
+kb.db
+content/

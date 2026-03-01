@@ -185,6 +185,9 @@ def main():
         })
 
     out_path = Path(args.output)
+    if not rows:
+        print("No resources matched. Try --no-filter or adjust config keywords.")
+        return 1
     with open(out_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=rows[0].keys())
         w.writeheader()

@@ -1,0 +1,29 @@
+{
+  "urls": {
+    "source": "file",
+    "file": "urls.txt",
+    "sitemap_url": null,
+    "product_from_url": {
+      "pattern": "/(help|docs|learn)/([^/]+)/",
+      "capture_group": 2,
+      "default": "default"
+    }
+  },
+  "scraper": {
+    "content_selectors": ["main", "[role=\"main\"]", ".content", "article", ".zoomin-content"],
+    "fallback": "body",
+    "wait_after_load_ms": 1500,
+    "timeout_ms": 30000,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+  },
+  "output": {
+    "content_dir": "content",
+    "manifest_path": "content/manifest.json",
+    "product_subdirs": true
+  },
+  "video": {
+    "extract_transcripts": true,
+    "track_selector": "video track, .video-js track",
+    "vtt_keywords": ["vtt", "caption", "subtitle"]
+  }
+}
